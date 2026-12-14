@@ -1,0 +1,137 @@
+@media (max-width: 1024px) {
+    .center {
+        padding-left: calc(50% - 786px/2);
+        padding-right: calc(50% - 786px/2);
+    }
+
+    .for {
+        &__item {
+            height: 268px;
+        }
+    }
+
+    .product-content {
+        column-gap: 29px;
+        row-gap: 39px;
+    }
+
+    .footer__logo {
+        display: none;
+    }
+    .cart {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        &__content {
+            padding-bottom: 32px;
+            grid-column: 1 / -1;
+            min-width: 0;
+        }
+        &__form {
+            grid-column: 1 / -1;
+            justify-self: center;
+            width: min(100%, 376px);
+        }
+        &__left {
+            width: auto;
+            flex: 1;
+            min-width: 0;
+        }
+        &__subtitle {
+            overflow-wrap: anywhere;
+        }
+    }
+
+    .filtering-box {
+        position: static;
+        width: 100%;
+        box-sizing: border-box;
+        margin-top: 16px;
+    }
+
+    .filtering__content {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 24px;
+    }
+
+    .filtering__left,
+    .filtering__right {
+        min-width: 0;
+        padding-right: 0;
+    }
+
+    .filtering__room-box {
+        padding-bottom: 32px;
+    }
+
+    .product-content {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .product {
+        width: auto;
+        min-width: 0;
+    }
+
+    .product__img {
+        display: block;
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+    }
+}
+
+@media (min-width: 768px) and (max-width:833px) {
+    .center {
+        padding-left: 24px;
+        padding-right: 24px;
+    }
+
+    .product {
+        width: 345px;
+    }
+
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+    .header {
+        gap: 16px;
+    }
+
+    .header__input {
+        width: clamp(160px, 28vw, 288px);
+        margin: 0 12px;
+        padding-left: 20px;
+    }
+
+    .header__nav-decoration {
+        gap: 20px;
+    }
+
+    .top__title,
+    .top-catalog__title,
+    .top-cart__title {
+        font-size: clamp(44px, 6vw, 64px);
+        line-height: 1.1;
+    }
+
+    .cart__button-box {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .cart__button {
+        max-width: 100%;
+    }
+
+    .footer {
+        gap: 32px;
+    }
+
+    .form__input,
+    .form__button {
+        max-width: 100%;
+    }
+}
